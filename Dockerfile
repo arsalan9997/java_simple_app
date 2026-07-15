@@ -1,5 +1,5 @@
 FROM eclipse-temurin:17-jre
 WORKDIR /app
-COPY target/java_simple_app-1.0.0.jar app.jar
-CMD ["java", "-jar", "app.jar"]
+COPY target/java_simple_app.war app.war
+CMD ["java","-jar","app.war"]
 EXPOSE 9090
